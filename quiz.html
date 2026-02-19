@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz pédagogique</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+          integrity="sha512-papJf+8a..." crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+
+<header>
+    <h1>Quiz sur la conception d'un module</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="module.html">Module</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <h2 class="quiz-title">Testez vos connaissances</h2>
+
+    <section id="quiz-container">
+
+        <div class="question">
+            <p>1. Qu'est-ce qu'un objectif pédagogique ?</p>
+            
+            <label class="option">
+                <input type="radio" name="q1" value="a">
+                <span>Une activité</span>
+            </label>
+            
+            <label class="option">
+                <input type="radio" name="q1" value="b">
+                <span>Un résultat attendu</span>
+            </label>
+        </div>
+
+        <div class="question">
+            <p>2. Quelle est la première étape de conception ?</p>
+            
+            <label class="option">
+                <input type="radio" name="q2" value="a">
+                <span>Analyse des besoins</span>
+            </label>
+            
+            <label class="option">
+                <input type="radio" name="q2" value="b">
+                <span>Évaluation</span>
+            </label>
+        </div>
+
+        <div class="question">
+            <p>3. Que signifie "formative" ?</p>
+            
+            <label class="option">
+                <input type="radio" name="q3" value="a">
+                <span>Permet d'apprendre en cours de route</span>
+            </label>
+            
+            <label class="option">
+                <input type="radio" name="q3" value="b">
+                <span>Examen final</span>
+            </label>
+        </div>
+
+        <button id="submit-quiz" class="btn-quiz">
+            <i class="fa fa-check-circle"></i> Valider
+        </button>
+
+        <div id="result"></div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Projet universitaire - 2025 | Ingénierie de formation</p>
+</footer>
+
+<script src="js/quiz.js"></script>
+
+</body>
+</html>
