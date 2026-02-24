@@ -4,8 +4,9 @@
 Ce projet est un portfolio professionnel présentant mes compétences et mes réalisations en développement web.
 
 ## Contexte
-Projet réalisé dans le cadre du Master 1 IFMN - Identité Numérique
-INSPE Paris- Année universitaire 2025-2026
+Projet réalisé dans le cadre du Master 1
+IFMN - Identité Numérique
+INSPE Paris - Année 2025-2026
 
 ## Technologies utilisées
 - HTML5
