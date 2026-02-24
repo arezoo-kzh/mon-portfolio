@@ -5,7 +5,7 @@ Ce projet est un portfolio professionnel présentant mes compétences et mes ré
 
 ## Contexte
 Projet réalisé dans le cadre du Master 1 IFMN - Identité Numérique
-Université de Lille - Année universitaire 2025-2026
+INSPE Paris- Année universitaire 2025-2026
 
 ## Technologies utilisées
 - HTML5
